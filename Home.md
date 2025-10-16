@@ -15,7 +15,7 @@ TrynDraft is a smart drafting assistant for League of Legends that provides data
 ### For Contributors
 - [Contribution Guide](Contribution-Guide) - How to contribute to TrynDraft
 - [Development Setup](Development-Setup) - Setting up your environment
-- [Branching Standards](Branching-Standards) - Git workflow
+- [Branching-Standards](Branching-Standards) - Git workflow
 
 ### Project Planning
 All detailed planning documents are in the main repository's `/planning` folder:
