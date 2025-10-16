@@ -27,8 +27,8 @@ All detailed planning documents are in the main repository's `/planning` folder:
 - [Research](/planning/research) - Game mechanics and technical research
 
 ### For Users
-- [User Guide](User-Guide) - How to use TrynDraft (coming soon)
-- [FAQ](FAQ) - Frequently asked questions
+- [User Guide](User-Guide) - How to use TrynDraft (not yet)
+- [FAQ](FAQ) - Frequently asked questions (not yet)
 
 ## 🚀 Current Status
 
