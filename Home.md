@@ -7,7 +7,7 @@ Welcome to the TrynDraft wiki! This is the central hub for all project documenta
 TrynDraft is a smart drafting assistant for League of Legends that provides data-driven champion recommendations and real-time draft analysis.
 
 **Quick Links:**
-- [Main Repository](https://github.com/takeridan17/TrynDraft)
+- [Main Repository](https://github.com/talkeridan17/TrynDraft)
 - [Project Planning](/planning) - Detailed requirements and design docs
 
 ## 📚 Documentation
