@@ -13,14 +13,6 @@ See [Development Setup](Development-Setup) for detailed instructions.
 ### 3. Make Your Changes
 - Follow our [Branching Standards](Branching-Standards)
 - Write clear commit messages
-- Test your changes
-- Update documentation if needed
-
-### 4. Submit Your Changes
-1. Push your branch: `git push origin feature/your-branch`
-2. Create a Pull Request to the `dev` branch
-3. Describe your changes and reference related issues
-4. Wait for review and address any feedback
 
 ## Code Standards
 
