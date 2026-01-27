@@ -1,39 +1,62 @@
 # TrynDraft Wiki
 
-Welcome to the TrynDraft wiki! This is the central hub for all project documentation, guides, and contribution information.
+Welcome to the TrynDraft wiki - your comprehensive guide to the AI-powered League of Legends drafting assistant.
 
-## 🎯 Project Overview
+## What is TrynDraft?
 
-TrynDraft is a smart drafting assistant for League of Legends that provides data-driven champion recommendations and real-time draft analysis.
+TrynDraft is an intelligent drafting tool that helps League of Legends players make better pick and ban decisions. It combines:
 
-**Quick Links:**
-- [Main Repository](https://github.com/talkeridan17/TrynDraft)
-- [Project Planning](https://github.com/talkeridan17/TrynDraft/tree/main/planning) - Detailed requirements and design docs
+- **Neural Network Recommendations**: A 50-feature PyTorch model that scores champions based on draft state, matchups, synergies, and user preferences
+- **LLM Analysis**: Strategic analysis powered by Qwen2.5-72B (or rule-based fallback) that explains why picks are good and provides gameplan advice
+- **User Preferences**: Personalized recommendations based on your champion pool, role, and proficiency ratings
 
-## 📚 Documentation
+## Quick Links
 
-### For Contributors
-- [Contribution Guide](https://github.com/talkeridan17/TrynDraft/wiki/Contribution%E2%80%90Guide) - How to contribute to TrynDraft
-- [Development Setup](/Development-Setup) - Setting up your environment TODO
-- [Branching Standards](https://github.com/talkeridan17/TrynDraft/wiki/Branching%E2%80%90Standards) - Git workflow
+| Page | Description |
+|------|-------------|
+| [Development Setup](Development-Setup) | How to set up the development environment |
+| [User Guide](User-Guide) | How to use TrynDraft effectively |
+| [Contributing](Contributing) | Guidelines for contributing to the project |
+| [Branching Standards](Branching-Standards) | Git workflow and branch naming conventions |
+| [FAQ](FAQ) | Frequently asked questions |
 
-### Project Planning
-All detailed planning documents are in the main repository's `/planning` folder:
+## Current Version
 
-- [Ideas](https://github.com/talkeridan17/TrynDraft/tree/main/planning/ideas) - Rough ideas and initial sketches
-- [Requirements](https://github.com/talkeridan17/TrynDraft/tree/main/planning/requirements) - Functional and technical requirements
-- [Design Documents](https://github.com/talkeridan17/TrynDraft/tree/main/planning/design) - UI/UX designs and architecture
-- [User Stories](https://github.com/talkeridan17/TrynDraft/tree/main/planning/user-stories) - User perspectives and use cases
-- [Research](https://github.com/talkeridan17/TrynDraft/tree/main/planning/research) - Game mechanics and technical research
+**Version:** 0.5.0-alpha
+**Status:** Active Development (Phase 3 - AI Integration)
 
-### For Users
-- [User Guide](User-Guide) - How to use TrynDraft TODO
-- [FAQ](FAQ) - Frequently asked questions TODO
+### What's Working
+- Complete draft interface with pick/ban phases
+- Manual cursor control (click any slot to select)
+- Drag-and-drop champion swapping
+- Champion search and filtering
+- Clickable recommendations in LLM panel
+- User authentication and profiles
+- Champion pool management with proficiency ratings
+- Neural network recommendations
+- LLM/rule-based analysis
 
-## 🚀 Current Status
+### In Progress
+- Data scraping pipeline (MOBAFire, LoLalytics)
+- LLM fine-tuning with LoL-specific content
+- Real matchup data integration
 
-Currently in the **planning phase**. Designing the architecture and gathering requirements before starting development.
+## Tech Stack
+
+| Layer | Technologies |
+|-------|-------------|
+| **Frontend** | React 19, TypeScript, Vite, TailwindCSS, Zustand |
+| **Backend** | FastAPI, Python 3.12, SQLAlchemy, PyTorch |
+| **AI/ML** | PyTorch NN (50 features), HuggingFace Qwen2.5-72B |
+| **Database** | SQLite (dev), PostgreSQL (prod) |
+| **Assets** | Riot Data Dragon, Community Dragon |
+
+## Getting Help
+
+- **Issues**: [GitHub Issues](https://github.com/your-repo/TrynDraft/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/your-repo/TrynDraft/discussions)
+- **Documentation**: This wiki + [README.md](https://github.com/your-repo/TrynDraft/blob/main/README.md)
 
 ---
 
-**Have questions?** Open an issue in the main repository or contact Idan.
+**Last Updated:** 2026-01-26
